@@ -144,7 +144,7 @@ export const projects: ProjectItem[] = [
     tech: ['Python','FastAPI', 'React', 'PostgreSQL', 'Neon DB'],
     highlights: [
       'Developed dynamic billing functionality supporting hourly, daily and monthly pricing calculations.',
-      'Implemented expense tracking and financial reporting to monitor operational costs, monthly income and buisnedd profitability.',
+      'Implemented expense tracking and financial reporting to monitor operational costs, monthly income and buisness profitability.',
       'Integrated Neon DB(PostgreSQL) for cloud-based data storage and designed a responsive interface for multi-device accessibility.',
     ],
   },
