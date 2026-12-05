@@ -136,18 +136,17 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
-    id: 'billing management',
-    title: 'Billing & Management System',
-    domain: 'Full Stack',
-    summary:
-      'A Web-based billing and management system built to track expenses and monitor the financial report of operational cost.',
-    tech: ['Python','FastAPI', 'React', 'PostgreSQL', 'Neon DB'],
-    highlights: [
-      'Developed dynamic billing functionality supporting hourly, daily and monthly pricing calculations.',
-      'Implemented expense tracking and financial reporting to monitor operational costs, monthly income and buisness profitability.',
-      'Integrated Neon DB(PostgreSQL) for cloud-based data storage and designed a responsive interface for multi-device accessibility.',
-    ],
-  },
+  id: 'billing-management',
+  title: 'Billing & Management System',
+  domain: 'Full Stack',
+  summary: 'A web-based billing and management system for handling rental services, construction contracts, expenses, and financial records.',
+  tech: ['React', 'Python', 'FastAPI', 'Neon DB', 'PostgreSQL'],
+  highlights: [
+    'Developed dynamic billing functionality supporting hourly, daily, and monthly pricing calculations.',
+    'Implemented expense tracking and financial reporting to monitor operational costs, monthly income, and business profitability.',
+    'Integrated Neon DB (PostgreSQL) for cloud-based data storage and designed a responsive interface for multi-device accessibility.'
+  ],
+},
   {
     id: 'pose-estimation',
     title: 'Human Pose Estimation for Sports Injury Prevention',
